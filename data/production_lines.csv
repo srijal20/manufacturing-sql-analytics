@@ -1,0 +1,13 @@
+line_id,plant_id,line_name,product_grade
+1,1,Vadodara-L1,Grade-A
+2,1,Vadodara-L2,Grade-B
+3,1,Vadodara-L3,Grade-C
+4,2,Paradip-L1,Grade-A
+5,2,Paradip-L2,Grade-B
+6,2,Paradip-L3,Grade-C
+7,3,Manali-L1,Grade-A
+8,3,Manali-L2,Grade-B
+9,3,Manali-L3,Grade-C
+10,4,Panipat-L1,Grade-A
+11,4,Panipat-L2,Grade-B
+12,4,Panipat-L3,Grade-C
